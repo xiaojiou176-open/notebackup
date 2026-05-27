@@ -5,6 +5,8 @@ macOS. Keep the upstream `notes-exporter` engine, then add path-aware exports,
 `launchd` scheduling, visible health checks, and a calmer recovery path when
 the local backup loop drifts.
 
+> 🤝 **Sister repo**: looking to recover deleted notes after the fact, not back them up beforehand? See [**notes-recover**](https://github.com/xiaojiou176-open/notes-recover) — the forensic-grade reader for Apple Notes' `NoteStore.sqlite` (recover deleted notes, browse the raw store, ship audit-ready bundles). `notebackup` covers the *before*; `notes-recover` covers the *after*. Together they cover the full Apple Notes lifecycle on macOS.
+
 After the control room already makes sense, the repo also ships extra builder
 and diagnostics surfaces so humans and coding agents can inspect the same
 backup state without turning the workflow into a hosted service.
